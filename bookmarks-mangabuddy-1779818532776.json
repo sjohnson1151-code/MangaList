@@ -1,0 +1,1212 @@
+{
+  "version": 1,
+  "exported_at": "2026-05-26T18:02:12.776Z",
+  "site": "MangaBuddy",
+  "bookmarks": [
+    {
+      "slug": "one-piece",
+      "name": "One Piece",
+      "type": 2
+    },
+    {
+      "slug": "grand-dwarf",
+      "name": "Grand Dwarf",
+      "type": 2
+    },
+    {
+      "slug": "rakujitsu-no-pathos",
+      "name": "Rakujitsu No Pathos",
+      "type": 2
+    },
+    {
+      "slug": "dandadan",
+      "name": "Dandadan",
+      "type": 2
+    },
+    {
+      "slug": "one-punch-man",
+      "name": "One Punch Man",
+      "type": 2
+    },
+    {
+      "slug": "ballroom-e-youkoso",
+      "name": "Ballroom E Youkoso",
+      "type": 2
+    },
+    {
+      "slug": "onee-san-is-invading",
+      "name": "Onee-San Is Invading!?",
+      "type": 2
+    },
+    {
+      "slug": "chainsaw-man",
+      "name": "Chainsaw Man",
+      "type": 2
+    },
+    {
+      "slug": "aragane-no-ko",
+      "name": "Aragane no Ko",
+      "type": 2
+    },
+    {
+      "slug": "more-than-lovers-less-than-friends",
+      "name": "More Than Lovers Less Than Friends",
+      "type": 2
+    },
+    {
+      "slug": "guard-pass",
+      "name": "Guard pass",
+      "type": 2
+    },
+    {
+      "slug": "kengan-omega",
+      "name": "Kengan Omega",
+      "type": 2
+    },
+    {
+      "slug": "jungle-juice",
+      "name": "Jungle Juice",
+      "type": 2
+    },
+    {
+      "slug": "kuro-no-shoukanshi",
+      "name": "Kuro No Shoukanshi",
+      "type": 2
+    },
+    {
+      "slug": "savage-hero",
+      "name": "Savage Hero",
+      "type": 2
+    },
+    {
+      "slug": "sss-class-suicide-hunter",
+      "name": "Sss-Class Suicide Hunter",
+      "type": 2
+    },
+    {
+      "slug": "sono-bisque-doll-wa-koi-wo-suru",
+      "name": "Sono Bisque Doll wa Koi wo suru",
+      "type": 2
+    },
+    {
+      "slug": "boku-no-hero-academia",
+      "name": "Boku No Hero Academia",
+      "type": 2
+    },
+    {
+      "slug": "saihate-no-paladin",
+      "name": "Saihate no Paladin",
+      "type": 2
+    },
+    {
+      "slug": "slave-of-the-magic-capitals-elite-troops",
+      "name": "Slave Of The Magic Capital's Elite Troops",
+      "type": 2
+    },
+    {
+      "slug": "bungo",
+      "name": "Bungo",
+      "type": 2
+    },
+    {
+      "slug": "bijin-onna-joushi-takizawa-san",
+      "name": "Bijin Onna Joushi Takizawa-san",
+      "type": 2
+    },
+    {
+      "slug": "my-s-rank-party-fired-me-for-being-a-cursificer-i-can-only-make-cursed-items-but-theyre-artifact-class",
+      "name": "My S-Rank Party Fired Me for Being a Cursificer ~ I Can Only Make “Cursed Items”, but They're Artifact Class!",
+      "type": 2
+    },
+    {
+      "slug": "akane-banashi",
+      "name": "Akane-banashi",
+      "type": 2
+    },
+    {
+      "slug": "sakamoto-days",
+      "name": "Sakamoto Days",
+      "type": 2
+    },
+    {
+      "slug": "undead-unluck",
+      "name": "Undead + Unluck",
+      "type": 2
+    },
+    {
+      "slug": "asumi-kakeru",
+      "name": "Asumi Kakeru",
+      "type": 2
+    },
+    {
+      "slug": "zatsuyou-fuyojutsushi-ga-jibun-no-saikyou-ni-kizuku-made",
+      "name": "Zatsuyou Fuyojutsushi ga Jibun no Saikyou ni Kizuku made",
+      "type": 2
+    },
+    {
+      "slug": "jiangshi-x",
+      "name": "Jiangshi X",
+      "type": 2
+    },
+    {
+      "slug": "rosen-garten-saga",
+      "name": "Rosen Garten Saga",
+      "type": 2
+    },
+    {
+      "slug": "kingdom",
+      "name": "Kingdom",
+      "type": 2
+    },
+    {
+      "slug": "gachiakuta",
+      "name": "Gachiakuta",
+      "type": 2
+    },
+    {
+      "slug": "hoarding-in-hell",
+      "name": "Hoarding in Hell",
+      "type": 2
+    },
+    {
+      "slug": "surviving-the-game-as-a-barbarian",
+      "name": "Surviving The Game as a Barbarian",
+      "type": 2
+    },
+    {
+      "slug": "dare-demo-dakeru-kimi-ga-suki",
+      "name": "Dare Demo Dakeru Kimi Ga Suki",
+      "type": 2
+    },
+    {
+      "slug": "tenkaichi-nihon-saikyou-bugeisha-ketteisen",
+      "name": "Tenkaichi - Nihon Saikyou Bugeisha Ketteisen",
+      "type": 2
+    },
+    {
+      "slug": "please-go-home-akutsu-san",
+      "name": "Please Go Home, Akutsu-San!",
+      "type": 2
+    },
+    {
+      "slug": "a-parallel-world-with-a-1-39-male-to-female-ratio-is-unexpectedly-normal",
+      "name": "A Parallel World With a 1:39 Male to Female Ratio is Unexpectedly Normal",
+      "type": 2
+    },
+    {
+      "slug": "when-i-returned-to-my-hometown-my-childhood-friend-was-broken",
+      "name": "When I Returned to My Hometown, My Childhood Friend was Broken",
+      "type": 2
+    },
+    {
+      "slug": "torima-minshuku-yadori-teki-na",
+      "name": "Torima Minshuku Yadori-teki na!",
+      "type": 2
+    },
+    {
+      "slug": "kanojo-no-sore-ni-yarareteru",
+      "name": "Kanojo no Sore ni Yarareteru",
+      "type": 2
+    },
+    {
+      "slug": "vinland-saga",
+      "name": "Vinland Saga",
+      "type": 2
+    },
+    {
+      "slug": "shinmai-ossan-bouken-sha-saikyou-paati-ni-shinu-hodo-kitae-rarete-muteki-ni-naru",
+      "name": "Shinmai Ossan Bouken-sha, Saikyou paati ni shinu hodo kitae rarete Muteki ni naru",
+      "type": 2
+    },
+    {
+      "slug": "dungeon-sherpa-meikyuu-michisaki-annainin",
+      "name": "Dungeon Sherpa: Meikyuu Michisaki Annainin",
+      "type": 2
+    },
+    {
+      "slug": "the-lazy-prince-becomes-a-genius",
+      "name": "The Lazy Prince Becomes A Genius",
+      "type": 2
+    },
+    {
+      "slug": "dai-dark",
+      "name": "Dai Dark",
+      "type": 2
+    },
+    {
+      "slug": "gaikotsu-kishi-sama-tadaima-isekai-e-odekake-chuu",
+      "name": "Gaikotsu Kishi-sama, Tadaima Isekai e Odekake-chuu",
+      "type": 2
+    },
+    {
+      "slug": "kaiju-no-8",
+      "name": "Kaiju No. 8",
+      "type": 2
+    },
+    {
+      "slug": "kumo-desu-ga-nani-ka",
+      "name": "Kumo Desu Ga, Nani Ka?",
+      "type": 2
+    },
+    {
+      "slug": "being-targeted-by-hyena-chan",
+      "name": "Being Targeted By Hyena-Chan",
+      "type": 2
+    },
+    {
+      "slug": "yajin-tensei-karate-survivor-in-another-world",
+      "name": "Yajin Tensei: Karate Survivor In Another World",
+      "type": 2
+    },
+    {
+      "slug": "isekai-ryouridou",
+      "name": "Isekai Ryouridou",
+      "type": 2
+    },
+    {
+      "slug": "l-a-g",
+      "name": "L.A.G",
+      "type": 2
+    },
+    {
+      "slug": "ragna-crimson",
+      "name": "Ragna Crimson",
+      "type": 2
+    },
+    {
+      "slug": "isekai-meikyuu-de-harem-o",
+      "name": "Isekai Meikyuu De Harem O",
+      "type": 2
+    },
+    {
+      "slug": "necromancers-evolutionary-traits",
+      "name": "Necromancer’s Evolutionary Traits",
+      "type": 2
+    },
+    {
+      "slug": "my-student-grew-huge-and-proposed-to-me",
+      "name": "My Student Grew Huge and Proposed to Me",
+      "type": 2
+    },
+    {
+      "slug": "older-elite-knight-is-cute-only-in-front-of-me",
+      "name": "Older Elite Knight Is Cute Only in Front of Me",
+      "type": 2
+    },
+    {
+      "slug": "shuumatsu-no-valkyrie",
+      "name": "Shuumatsu no Valkyrie",
+      "type": 2
+    },
+    {
+      "slug": "kekkon-yubiwa-monogatari",
+      "name": "Kekkon Yubiwa Monogatari",
+      "type": 2
+    },
+    {
+      "slug": "please-give-me-your-blood-i-will-serve-you-in-gratitude",
+      "name": "Please Give Me Your Blood I Will Serve You in Gratitude",
+      "type": 2
+    },
+    {
+      "slug": "lets-be-an-adventurer-defeating-dungeons-with-a-skill-board",
+      "name": "Let's be an Adventurer! ~Defeating Dungeons with a Skill Board~",
+      "type": 2
+    },
+    {
+      "slug": "after-being-reborn-i-became-the-strongest-to-save-everyone",
+      "name": "After Being Reborn, I Became the Strongest to Save Everyone",
+      "type": 2
+    },
+    {
+      "slug": "the-other-worlds-wizard-does-not-chant",
+      "name": "The Other World's Wizard Does Not Chant",
+      "type": 2
+    },
+    {
+      "slug": "the-most-notorious-talker-runs-the-worlds-greatest-clan",
+      "name": "The Most Notorious “Talker” Runs the World’s Greatest Clan",
+      "type": 2
+    },
+    {
+      "slug": "hero-girl-healer-boy-touch-or-death",
+      "name": "Hero Girl × Healer Boy: Touch or Death",
+      "type": 2
+    },
+    {
+      "slug": "radiant",
+      "name": "Radiant",
+      "type": 2
+    },
+    {
+      "slug": "in-another-world-where-baseball-is-war-a-high-school-ace-player-will-save-a-weak-nation",
+      "name": "In Another World where Baseball is War, a High School Ace Player will Save a Weak Nation",
+      "type": 2
+    },
+    {
+      "slug": "ottoman",
+      "name": "Ottoman",
+      "type": 0
+    },
+    {
+      "slug": "please-dont-bully-me-nagatoro",
+      "name": "Please Don't Bully Me, Nagatoro",
+      "type": 2
+    },
+    {
+      "slug": "tensei-goblin-dakedo-shitsumon-aru",
+      "name": "Tensei Goblin dakedo Shitsumon aru?",
+      "type": 2
+    },
+    {
+      "slug": "dungeon-tou-de-yadoya-wo-yarou-souzou-mahou-wo-moratta-ore-no-hosoude-hanjouki",
+      "name": "Dungeon Tou de Yadoya wo Yarou! Souzou Mahou wo Moratta Ore no Hosoude Hanjouki",
+      "type": 2
+    },
+    {
+      "slug": "otome-no-harawata-hoshi-no-iro",
+      "name": "Otome No Harawata Hoshi No Iro",
+      "type": 2
+    },
+    {
+      "slug": "elf-san-wa-yaserarenai",
+      "name": "Elf-san wa Yaserarenai.",
+      "type": 2
+    },
+    {
+      "slug": "damn-reincarnation",
+      "name": "Damn Reincarnation (manhwa)",
+      "type": 2
+    },
+    {
+      "slug": "reincarnation-coliseum",
+      "name": "Reincarnation Coliseum",
+      "type": 2
+    },
+    {
+      "slug": "star-embracing-swordmaster",
+      "name": "Star-Embracing Swordmaster",
+      "type": 0
+    },
+    {
+      "slug": "b-rank-adventurer-with-an-evil-look-becomes-a-daddy-to-the-protagonist-and-his-childhood-friends",
+      "name": "B-Rank Adventurer With an Evil Look Becomes a Daddy to the Protagonist and His Childhood Friends",
+      "type": 2
+    },
+    {
+      "slug": "doom-breaker",
+      "name": "Doom Breaker",
+      "type": 0
+    },
+    {
+      "slug": "the-priest-of-corruption",
+      "name": "The Priest of Corruption",
+      "type": 0
+    },
+    {
+      "slug": "steel-eating-player",
+      "name": "Steel-Eating Player",
+      "type": 0
+    },
+    {
+      "slug": "the-god-of-high-school",
+      "name": "The God Of High School",
+      "type": 0
+    },
+    {
+      "slug": "overpowered-sword",
+      "name": "Overpowered Sword",
+      "type": 0
+    },
+    {
+      "slug": "bottom-tier-university-journal",
+      "name": "Bottom Tier University Journal",
+      "type": 0
+    },
+    {
+      "slug": "99-boss",
+      "name": "99 Boss",
+      "type": 0
+    },
+    {
+      "slug": "genius-corpse-collecting-warrior",
+      "name": "Genius Corpse-Collecting Warrior",
+      "type": 0
+    },
+    {
+      "slug": "tower-dungeon",
+      "name": "Tower Dungeon",
+      "type": 0
+    },
+    {
+      "slug": "hells-paradise-jigokuraku",
+      "name": "Hell's Paradise: Jigokuraku",
+      "type": 0
+    },
+    {
+      "slug": "wild-strawberry",
+      "name": "Wild Strawberry",
+      "type": 0
+    },
+    {
+      "slug": "the-kouhai-who-went-from-introvert-to-influencer",
+      "name": "The Kouhai Who Went From Introvert To Influencer",
+      "type": 0
+    },
+    {
+      "slug": "monster-hunter",
+      "name": "Monster Hunter",
+      "type": 0
+    },
+    {
+      "slug": "astro-royale",
+      "name": "Astro Royale",
+      "type": 0
+    },
+    {
+      "slug": "return-of-the-mount-hua-sect",
+      "name": "Return Of The Mount Hua Sect",
+      "type": 0
+    },
+    {
+      "slug": "i-want-to-let-saejima-sensei-go",
+      "name": "I Want to Let Saejima-sensei go",
+      "type": 0
+    },
+    {
+      "slug": "reincarnation-of-the-suicidal-battle-god",
+      "name": "Reincarnation Of The Suicidal Battle God",
+      "type": 0
+    },
+    {
+      "slug": "tomb-raider-king",
+      "name": "Tomb Raider King",
+      "type": 0
+    },
+    {
+      "slug": "a-returners-magic-should-be-special",
+      "name": "A Returner's Magic Should Be Special",
+      "type": 0
+    },
+    {
+      "slug": "you-like-me-mama-not-my-daughter",
+      "name": "You Like Me (Mama), Not My Daughter!?",
+      "type": 0
+    },
+    {
+      "slug": "isekai-minecraft",
+      "name": "Isekai Minecraft",
+      "type": 0
+    },
+    {
+      "slug": "my-female-sword-master-who-i-live-with-is-so-cute-that-im-happy-every-day",
+      "name": "My Female Sword Master, Who I Live With, Is So Cute That I’m Happy Every Day",
+      "type": 0
+    },
+    {
+      "slug": "dungeon-ni-hisomu-yandere-na-kanojo-ni-ore-wa-nando-mo-korosareru",
+      "name": "Dungeon ni Hisomu Yandere na Kanojo ni Ore wa Nando mo Korosareru",
+      "type": 0
+    },
+    {
+      "slug": "hells-tormentor-kraken",
+      "name": "Hell’s Tormentor Kraken",
+      "type": 0
+    },
+    {
+      "slug": "teisou-gyakuten-sekai-no-doutei-henkyou-ryoushu-kishi",
+      "name": "Teisou Gyakuten Sekai no Doutei Henkyou Ryoushu Kishi",
+      "type": 0
+    },
+    {
+      "slug": "volcanic-age",
+      "name": "Volcanic Age",
+      "type": 0
+    },
+    {
+      "slug": "st-r-strike-it-rich",
+      "name": "ST✰R: Strike it Rich",
+      "type": 0
+    },
+    {
+      "slug": "goblin-slayer",
+      "name": "Goblin Slayer",
+      "type": 0
+    },
+    {
+      "slug": "kalli-the-champion",
+      "name": "Kalli The Champion",
+      "type": 0
+    },
+    {
+      "slug": "maplestory-the-last-adventurer",
+      "name": "Maplestory: The Last Adventurer",
+      "type": 0
+    },
+    {
+      "slug": "the-patchwork-hero",
+      "name": "The Patchwork Hero",
+      "type": 0
+    },
+    {
+      "slug": "im-a-level-d-student",
+      "name": "I'm a Level D Student",
+      "type": 0
+    },
+    {
+      "slug": "they-are-still-being-shaken-this-morning",
+      "name": "They Are Still Being Shaken This Morning.",
+      "type": 0
+    },
+    {
+      "slug": "desperately-making-her-a-princess",
+      "name": "Desperately Making Her a Princess",
+      "type": 0
+    },
+    {
+      "slug": "tokyo-kaijin-rhapsody",
+      "name": "Tokyo Kaijin Rhapsody",
+      "type": 0
+    },
+    {
+      "slug": "arrogant-slave",
+      "name": "Arrogant Slave",
+      "type": 0
+    },
+    {
+      "slug": "centuria",
+      "name": "Centuria",
+      "type": 0
+    },
+    {
+      "slug": "swordmasters-youngest-son",
+      "name": "Swordmaster’s Youngest Son",
+      "type": 0
+    },
+    {
+      "slug": "lord-of-goblins",
+      "name": "Lord of Goblins",
+      "type": 0
+    },
+    {
+      "slug": "regressed-life-of-the-sword-clans-ignoble-reincarnator",
+      "name": "Regressed life of the Sword Clan’s Ignoble Reincarnator",
+      "type": 0
+    },
+    {
+      "slug": "revenge-of-the-iron-blooded-sword-hound",
+      "name": "Revenge of the Iron-Blooded Sword Hound",
+      "type": 0
+    },
+    {
+      "slug": "return-of-the-disaster-class-hero",
+      "name": "Return of the Disaster-Class Hero",
+      "type": 0
+    },
+    {
+      "slug": "road-to-kingdom",
+      "name": "Road To Kingdom",
+      "type": 0
+    },
+    {
+      "slug": "a-brainless-person-who-carries-luggage",
+      "name": "A Brainless Person Who Carries Luggage",
+      "type": 0
+    },
+    {
+      "slug": "rugby-rumble",
+      "name": "Rugby Rumble",
+      "type": 0
+    },
+    {
+      "slug": "something-naughty-would-happen-if-they-knew-each-others-thoughts",
+      "name": "Something Naughty Would Happen If They Knew Each Other's Thoughts",
+      "type": 0
+    },
+    {
+      "slug": "worthless-regression",
+      "name": "Worthless Regression",
+      "type": 0
+    },
+    {
+      "slug": "standard-of-reincarnation",
+      "name": "Standard of Reincarnation",
+      "type": 0
+    },
+    {
+      "slug": "my-favorite-vtuber-is-scary-irl",
+      "name": "My Favorite VTuber Is Scary IRL",
+      "type": 0
+    },
+    {
+      "slug": "rairairai",
+      "name": "Rairairai",
+      "type": 0
+    },
+    {
+      "slug": "solo-reincarnation",
+      "name": "Solo Reincarnation",
+      "type": 0
+    },
+    {
+      "slug": "dragonslayers-class-regression",
+      "name": "Dragonslayer’s Class Regression",
+      "type": 0
+    },
+    {
+      "slug": "i-can-raise-skeletons",
+      "name": "I Can Raise Skeletons",
+      "type": 0
+    },
+    {
+      "slug": "only-i-know-the-world-is-ending-and-getting-killed-by-rampaging-beasts-only-makes-me-stronger",
+      "name": "Only I Know the World Is Ending and Getting Killed by Rampaging Beasts Only Makes Me Stronger",
+      "type": 0
+    },
+    {
+      "slug": "whats-inside-kamiyamas-paper-bag",
+      "name": "What's inside Kamiyama's Paper Bag",
+      "type": 0
+    },
+    {
+      "slug": "blue-lock",
+      "name": "Blue Lock",
+      "type": 0
+    },
+    {
+      "slug": "ryuu-to-ayumu-nariagari-boukensha-dou",
+      "name": "Ryuu to Ayumu Nariagari Boukensha-dou",
+      "type": 0
+    },
+    {
+      "slug": "isekai-koushoku-musou-roku",
+      "name": "Isekai Koushoku Musou Roku",
+      "type": 0
+    },
+    {
+      "slug": "rappa-yankee-ninpuuchou",
+      "name": "Rappa  Yankee Ninpuuchou",
+      "type": 0
+    },
+    {
+      "slug": "the-exiled-reincarnated-heavy-knight-is-unrivaled-in-game-knowledge",
+      "name": "The Exiled Reincarnated Heavy Knight Is Unrivaled in Game Knowledge",
+      "type": 0
+    },
+    {
+      "slug": "reincarnated-as-the-lazy-and-villainous-noble-i-broke-the-scenario-and-became-the-most-formidable-with-extraordinary-magic",
+      "name": "Reincarnated as the lazy and villainous noble, I broke the scenario and became the most formidable with extraordinary magic",
+      "type": 0
+    },
+    {
+      "slug": "abandoned-the-hero-whos-so-strong-he-breaks-every-weapon-and-the-elf-blacksmith",
+      "name": "Abandoned: The Hero Who's So Strong He Breaks Every Weapon and The Elf Blacksmith",
+      "type": 0
+    },
+    {
+      "slug": "the-100th-regression-of-the-max-level-player",
+      "name": "The 100th Regression of the Max-Level Player",
+      "type": 0
+    },
+    {
+      "slug": "eternally-regressing-knight",
+      "name": "Eternally Regressing Knight",
+      "type": 0
+    },
+    {
+      "slug": "surviving-the-apocalypse",
+      "name": "Surviving the Apocalypse",
+      "type": 0
+    },
+    {
+      "slug": "the-barbarian-of-seoul-station",
+      "name": "The Barbarian of Seoul Station",
+      "type": 0
+    },
+    {
+      "slug": "versus",
+      "name": "Versus",
+      "type": 0
+    },
+    {
+      "slug": "rebirth-of-the-demon-lord-the-slave-who-conquered-fate",
+      "name": "Rebirth of the Demon Lord: the Slave who Conquered Fate",
+      "type": 0
+    },
+    {
+      "slug": "galaxias",
+      "name": "Galaxias",
+      "type": 0
+    },
+    {
+      "slug": "even-the-captain-knight-miss-elf-wants-to-be-a-maiden",
+      "name": "Even the Captain Knight, Miss Elf, Wants to be a Maiden.",
+      "type": 0
+    },
+    {
+      "slug": "the-witch-and-the-mercenary",
+      "name": "The Witch and the Mercenary",
+      "type": 0
+    },
+    {
+      "slug": "the-last-adventurer",
+      "name": "The Last Adventurer",
+      "type": 0
+    },
+    {
+      "slug": "academys-genius-swordsman",
+      "name": "Academy’s Genius Swordsman",
+      "type": 0
+    },
+    {
+      "slug": "dungeon-porter",
+      "name": "Dungeon Porter",
+      "type": 0
+    },
+    {
+      "slug": "the-gals-in-my-class-treat-me-like-air",
+      "name": "The Gals in My Class Treat Me Like Air",
+      "type": 0
+    },
+    {
+      "slug": "i-was-reincarnated-as-an-evil-noble-in-a-game-and-became-unparalleled-with-my-overpowered-muscles",
+      "name": "I Was Reincarnated as an Evil Noble in a Game and Became Unparalleled With My Overpowered Muscles",
+      "type": 0
+    },
+    {
+      "slug": "bouken-ni-wa-buki-ga-hitsuyou-da-kodawari-rudy-no-kajiya-kurashi",
+      "name": "Bouken Ni Wa, Buki Ga Hitsuyou Da! ~Kodawari Rudy no Kajiya Kurashi~",
+      "type": 0
+    },
+    {
+      "slug": "lostend",
+      "name": "Lostend",
+      "type": 0
+    },
+    {
+      "slug": "wail-of-weakness",
+      "name": "Wail Of Weakness",
+      "type": 0
+    },
+    {
+      "slug": "the-extras-academy-survival-guide",
+      "name": "The Extra’s Academy Survival Guide",
+      "type": 0
+    },
+    {
+      "slug": "tengoku-de-akuma-ga-boku-wo-miwaku-suru",
+      "name": "Tengoku de Akuma ga Boku wo Miwaku Suru",
+      "type": 0
+    },
+    {
+      "slug": "return-of-the-apocalypse-class-death-knight",
+      "name": "Return of the Apocalypse-Class Death Knight",
+      "type": 0
+    },
+    {
+      "slug": "i-was-more-overpowered-than-the-hero-so-i-hid-my-power",
+      "name": "I was more overpowered than the hero, so I hid my power!",
+      "type": 0
+    },
+    {
+      "slug": "the-apocalypse-is-here",
+      "name": "The Apocalypse is Here",
+      "type": 0
+    },
+    {
+      "slug": "the-regressed-son-of-a-duke-is-an-assassin",
+      "name": "The Regressed Son of a Duke is an Assassin",
+      "type": 0
+    },
+    {
+      "slug": "yachiru-san-grows-when-praised",
+      "name": "Yachiru-san grows when praised",
+      "type": 0
+    },
+    {
+      "slug": "a-barbarians-adventure-in-a-fantasy-world",
+      "name": "A Barbarian’s Adventure in a Fantasy World",
+      "type": 0
+    },
+    {
+      "slug": "hyouketsu-reijou-sama-wo-follow-shitara-mechamecha-dekiai-sareteshimatta-ken",
+      "name": "Hyouketsu Reijou-sama wo Follow Shitara, Mechamecha Dekiai Sareteshimatta Ken",
+      "type": 0
+    },
+    {
+      "slug": "boss-booze-and-bright-stars",
+      "name": "Boss, Booze and Bright Stars",
+      "type": 0
+    },
+    {
+      "slug": "hyoukaku-no-meteoria",
+      "name": "Hyoukaku no Meteoria",
+      "type": 0
+    },
+    {
+      "slug": "the-fainted-hero-and-the-assassination-princess",
+      "name": "The Fainted Hero and The Assassination Princess",
+      "type": 0
+    },
+    {
+      "slug": "ex-assassin-who-killed-the-hero-jobless-middle-aged-man-starting-a-new-life",
+      "name": "Ex-Assassin Who Killed the Hero. ~Jobless Middle-Aged Man Starting a New Life~",
+      "type": 0
+    },
+    {
+      "slug": "dorei-senshi-no-isekai-taneuma-seikatsu",
+      "name": "Dorei Senshi no Isekai Taneuma Seikatsu",
+      "type": 0
+    },
+    {
+      "slug": "kuni-wo-owareta-ryuushi-san-hirowareta-ringoku-de-ukkari-musou-shite-shimau",
+      "name": "Kuni wo Owareta Ryuushi-san, Hirowareta Ringoku de Ukkari Musou shite Shimau.",
+      "type": 0
+    },
+    {
+      "slug": "gyaru-to-shachiku-genkai-riiman-wa-nani-wo-shidekasu-ka-wakaranai",
+      "name": "Gyaru to Shachiku -Genkai Riiman wa Nani wo Shidekasu ka Wakaranai-",
+      "type": 0
+    },
+    {
+      "slug": "senki-survival-saga-isekai-no-unmei-o-kaketa-mujintou-fujun-iseikouyuu",
+      "name": "Senki Survival Saga: Isekai no Unmei o Kaketa Mujintou Fujun Iseikouyuu",
+      "type": 0
+    },
+    {
+      "slug": "punch-rush-jk-tara-chan",
+      "name": "Punch Rush JK Tara-chan",
+      "type": 0
+    },
+    {
+      "slug": "on-my-way-home-from-work-my-beautiful-single-boss-asked-me-to-do-something-for-her",
+      "name": "On My Way Home from Work, My Beautiful Single Boss Asked Me to Do Something for Her",
+      "type": 0
+    },
+    {
+      "slug": "the-regressed-mercenarys-machinations",
+      "name": "The Regressed Mercenary’s Machinations",
+      "type": 0
+    },
+    {
+      "slug": "dungeon-crawler-carl",
+      "name": "Dungeon Crawler Carl",
+      "type": 0
+    },
+    {
+      "slug": "living-together-with-the-queen-from-my-high-school-days",
+      "name": "Living together with the queen from my high school days",
+      "type": 0
+    },
+    {
+      "slug": "amari-chan-the-girl-i-found-next-to-the-number-one-girl-everyone-wants-as-a-girlfriend",
+      "name": "Amari-chan, the Girl I Found Next to the Number One Girl Everyone Wants as a Girlfriend",
+      "type": 0
+    },
+    {
+      "slug": "kusobitch-na-gal-ane-o-wakaraseru-hanashi",
+      "name": "Kusobitch na Gal Ane o Wakaraseru Hanashi",
+      "type": 0
+    },
+    {
+      "slug": "red-blue",
+      "name": "Red Blue",
+      "type": 0
+    },
+    {
+      "slug": "shachiku-kensei-haishinsha-ni-naru-black-guild-kaishain-ukkari-kaishayou-kaisen-de-s-kyuu-monster-wo-aite-ni-musou-suru-tokoro-wo-zenkoku-haishin-shite-shimau",
+      "name": "Shachiku Kensei, Haishinsha ni naru - Black Guild Kaishain, Ukkari Kaishayou Kaisen de S-kyuu Monster wo Aite ni Musou suru Tokoro wo Zenkoku Haishin shite shimau",
+      "type": 0
+    },
+    {
+      "slug": "tenga-tensei-one-shota-elf-to-sugosu-rinri-fuyou-no-isekai-life",
+      "name": "Tenga Tensei - One Shota Elf to Sugosu Rinri Fuyou no Isekai Life",
+      "type": 0
+    },
+    {
+      "slug": "bishuu-gyakuten-sekai-de-chiryoushi-yattemasu",
+      "name": "Bishuu Gyakuten Sekai de Chiryoushi Yattemasu",
+      "type": 0
+    },
+    {
+      "slug": "orc-hero-story-discovery-chronicles",
+      "name": "Orc Hero Story - Discovery Chronicles",
+      "type": 0
+    },
+    {
+      "slug": "happy-face-from-slave-to-arena-legend",
+      "name": "Happy Face: From Slave to Arena Legend",
+      "type": 0
+    },
+    {
+      "slug": "the-world-bows-down-before-my-flames",
+      "name": "The World Bows Down Before My Flames",
+      "type": 0
+    },
+    {
+      "slug": "big-muki-muki-and-small-muchi-muchi",
+      "name": "Big Muki Muki & Small Muchi Muchi",
+      "type": 0
+    },
+    {
+      "slug": "teisou-gyakuten-sekai-de-yuiitsu-no-otoko-kishi-no-ore-onna-kishi-gakuen-ni-nyuugaku-shitara-nazeka-eiyou-atsukai-sareta-zetsurin-skill-de-harem-musou",
+      "name": "Teisou Gyakuten Sekai De Yuiitsu No Otoko Kishi No Ore, Onna Kishi Gakuen Ni Nyuugaku Shitara Nazeka Eiyou Atsukai Sareta ~Zetsurin Skill De Harem Musou~",
+      "type": 0
+    },
+    {
+      "slug": "sono-akuyaku-kizoku-mama-heroine-ga-suki-sugiru-shinshi-na-doryoku-de-saikyou-to-nari-fuguu-na-oshi-chara-tasukemakuru",
+      "name": "Sono Akuyaku Kizoku, Mama Heroine ga Suki Sugiru ~Shinshi na Doryoku de Saikyou to Nari Fuguu na Oshi Chara Tasukemakuru~",
+      "type": 0
+    },
+    {
+      "slug": "sakusei-byoutou-zenrei-ban",
+      "name": "Sakusei Byoutou Zenrei-ban",
+      "type": 0
+    },
+    {
+      "slug": "kouiu-no-gaii",
+      "name": "Kouiu no Gaii",
+      "type": 0
+    },
+    {
+      "slug": "the-wandering-knights-survival-manual",
+      "name": "The Wandering Knight’s Survival Manual",
+      "type": 0
+    },
+    {
+      "slug": "ochikobore-eji-minarai-no-shounen-jitsu-wa-saikyou-saiaku-no-asashin",
+      "name": "Ochikobore Eji Minarai no Shounen. (Jitsu wa) Saikyou Saiaku no Asashin.",
+      "type": 0
+    },
+    {
+      "slug": "burakku-gakkou-ni-tsutomete-shimatta-sensei",
+      "name": "Burakku Gakkou Ni Tsutomete Shimatta Sensei",
+      "type": 0
+    },
+    {
+      "slug": "the-cutest-girl-closest-to-me",
+      "name": "The Cutest Girl Closest to Me",
+      "type": 0
+    },
+    {
+      "slug": "isekai-nidome-no-ossan-dou-kangaete-mo-koukousei-yuusha-yori-tsuyoi",
+      "name": "Isekai Nidome no Ossan, Dou Kangaete mo Koukousei Yuusha Yori Tsuyoi",
+      "type": 0
+    },
+    {
+      "slug": "todoroki-daimaru-no-kikai-taikendan",
+      "name": "Todoroki Daimaru no Kikai Taikendan",
+      "type": 0
+    },
+    {
+      "slug": "reincarnated-as-the-strongest-monster-eater-revenge-on-the-tyrant-dragon",
+      "name": "Reincarnated as the Strongest Monster Eater꞉ Revenge on the Tyrant Dragon",
+      "type": 0
+    },
+    {
+      "slug": "colorist",
+      "name": "Colorist",
+      "type": 0
+    },
+    {
+      "slug": "craft-game-no-nouryoku-de-isekai-kouryaku",
+      "name": "Craft Game No Nouryoku De Isekai Kouryaku!!",
+      "type": 0
+    },
+    {
+      "slug": "dekai-usagi-ni-natsukareta",
+      "name": "DEKAI USAGI ni Natsukareta!?",
+      "type": 0
+    },
+    {
+      "slug": "alone-as-a-slime",
+      "name": "Alone as a Slime",
+      "type": 0
+    },
+    {
+      "slug": "fog-land",
+      "name": "Fog Land",
+      "type": 0
+    },
+    {
+      "slug": "sentenced-to-be-a-hero-the-prison-records-of-penal-hero-unit-9004",
+      "name": "Sentenced to Be a Hero: The Prison Records of Penal Hero Unit 9004",
+      "type": 0
+    },
+    {
+      "slug": "impure-sisters-do-not-repent",
+      "name": "Impure Sisters Do Not Repent",
+      "type": 0
+    },
+    {
+      "slug": "a-mercenarys-rebirth-among-nobles",
+      "name": "A Mercenary’s Rebirth Among Nobles",
+      "type": 0
+    },
+    {
+      "slug": "the-tale-of-the-skeleton-messenger",
+      "name": "The Tale Of The Skeleton Messenger",
+      "type": 0
+    },
+    {
+      "slug": "warrior-cariel",
+      "name": "Warrior Cariel",
+      "type": 0
+    },
+    {
+      "slug": "i-suddenly-found-myself-as-the-villainous-general-in-a-hack-and-slash-game-ill-smash-apart-the-doom-route",
+      "name": "I Suddenly Found Myself as the Villainous General in a hack-and-slash Game~ I'll Smash Apart the Doom Route~",
+      "type": 0
+    },
+    {
+      "slug": "chillin-on-an-uninhabited-island-in-another-world",
+      "name": "Chillin’ on an Uninhabited Island in Another World",
+      "type": 0
+    },
+    {
+      "slug": "kuma-to-usagi-wa-tomodachi-de-wa-irarenai",
+      "name": "Kuma to Usagi wa Tomodachi de wa Irarenai",
+      "type": 0
+    },
+    {
+      "slug": "gendai-dungeon-life-no-tsuzuki-wa-isekai-open-world-de",
+      "name": "Gendai Dungeon Life no Tsuzuki wa Isekai Open World de!",
+      "type": 0
+    },
+    {
+      "slug": "orc-no-shuhai-ni-shukufuku-wo",
+      "name": "Orc no Shuhai ni Shukufuku wo",
+      "type": 0
+    },
+    {
+      "slug": "olympia-of-infidelity",
+      "name": "Olympia of Infidelity",
+      "type": 0
+    },
+    {
+      "slug": "isekai-harem-loop-kurikaesareru-1-nichi-kara-dasshutsu-suru-tame-ni-dakimakurimasu",
+      "name": "Isekai Harem Loop ～Kurikaesareru 1-nichi kara dasshutsu suru tame ni dakimakurimasu～",
+      "type": 0
+    },
+    {
+      "slug": "atm-ojisan-isekai-de-mote-ki-ga-tomaranai",
+      "name": "ATM Ojisan - Isekai De Mote-ki Ga Tomaranai!",
+      "type": 0
+    },
+    {
+      "slug": "osananajimi-ga-hisabisa-ni-saikai-shitara-otagai-kyonyuu-ni-natteta",
+      "name": "Osananajimi ga Hisabisa ni Saikai Shitara Otagai Kyonyuu ni Natteta",
+      "type": 0
+    },
+    {
+      "slug": "steel-emperor",
+      "name": "Steel Emperor",
+      "type": 0
+    },
+    {
+      "slug": "the-rebel-of-the-tyrant-noble-house-aster",
+      "name": "The Rebel of the Tyrant Noble House — Aster",
+      "type": 0
+    },
+    {
+      "slug": "marrying-a-goddess-and-living-as-newlyweds-in-another-world",
+      "name": "Marrying a Goddess and Living as Newlyweds in Another World",
+      "type": 0
+    },
+    {
+      "slug": "nemu-the-corpse-bearer",
+      "name": "Nemu the Corpse Bearer",
+      "type": 0
+    },
+    {
+      "slug": "fantasy-enlistment-squad",
+      "name": "Fantasy Enlistment Squad",
+      "type": 0
+    },
+    {
+      "slug": "ore-ga-inai-to-sugu-chomeru-hakanagi-kasumi",
+      "name": "Ore ga Inai to Sugu Chomeru Hakanagi Kasumi",
+      "type": 0
+    },
+    {
+      "slug": "im-quitting-erotic-manga",
+      "name": "I'm Quitting Erotic Manga",
+      "type": 0
+    },
+    {
+      "slug": "i-was-the-palace-locksmith-but-i-was-banished-after-hiding-my-powers",
+      "name": "I Was the Palace Locksmith, but I Was Banished After Hiding My Powers",
+      "type": 0
+    },
+    {
+      "slug": "mimi",
+      "name": "Mimi",
+      "type": 0
+    },
+    {
+      "slug": "the-harem-of-a-nation-that-will-perish-in-six-days",
+      "name": "The Harem of a Nation That Will Perish in Six Days",
+      "type": 0
+    },
+    {
+      "slug": "yuusha-izoku",
+      "name": "Yuusha Izoku",
+      "type": 0
+    },
+    {
+      "slug": "shokei-sareta-shi-ni-modori-no-dairoku-ouji-wa-kokoku-wo-sute-ringoku-no-guillotine-koujo-to-fukushuu-wo-chikau",
+      "name": "Shokei Sareta Shi ni Modori No Dairoku Ouji wa Kokoku wo Sute, Ringoku no Guillotine Koujo to Fukushuu wo Chikau",
+      "type": 0
+    },
+    {
+      "slug": "chounin-a-wa-akuyaku-reijou-wo-doushitemo-sukuitai-dobu-to-sora-to-koori-no-himegimi",
+      "name": "Chounin A wa Akuyaku Reijou wo Doushitemo Sukuitai ~Dobu to Sora to Koori no Himegimi~",
+      "type": 0
+    },
+    {
+      "slug": "dore-dake-doryoku-shite-mo-mannen-level-0-no-ore-wa-tsuihou-sareta-shin-no-teki-to-yobareta-shounen-wa-shachiku-megami-to-deatte-saikyou-no-chikara-wo-te-ni-ireru",
+      "name": "Dore dake Doryoku Shite mo Mannen Level 0 no Ore wa Tsuihou Sareta: Shin no Teki to Yobareta Shounen wa, Shachiku Megami to Deatte Saikyou no Chikara wo Te ni Ireru",
+      "type": 0
+    },
+    {
+      "slug": "tanaka-and-mizuno-do-not-understand-each-other",
+      "name": "Tanaka and Mizuno Do Not Understand Each Other",
+      "type": 0
+    },
+    {
+      "slug": "becoming-the-monarch",
+      "name": "Becoming the Monarch",
+      "type": 0
+    },
+    {
+      "slug": "gal-shinkan-wa-rizare-ga-darui",
+      "name": "Gal Shinkan wa Rizare ga Darui",
+      "type": 0
+    },
+    {
+      "slug": "working-abroad-in-another-world-a-simple-job-to-bring-home-an-annual-salary-of-one-trillion-yen",
+      "name": "Working Abroad in Another World ~ A Simple Job to Bring Home an Annual Salary of One Trillion Yen",
+      "type": 0
+    },
+    {
+      "slug": "holy-pilgrimage-ecstasy",
+      "name": "Holy Pilgrimage Ecstasy",
+      "type": 0
+    },
+    {
+      "slug": "marias-curse",
+      "name": "Maria's Curse",
+      "type": 0
+    },
+    {
+      "slug": "fat-hitman",
+      "name": "Fat Hitman",
+      "type": 0
+    },
+    {
+      "slug": "nakama-wo-mamotte-shindara-nijuunen-go-no-onaji-sekai-ni-umarekawatta-kudan-demo-ore-tensei-nikame-nandakedo",
+      "name": "Nakama wo Mamotte Shindara Nijuunen Go no Onaji Sekai ni Umarekawatta Kudan……demo Ore, Tensei Nikame Nandakedo?",
+      "type": 0
+    }
+  ]
+}
